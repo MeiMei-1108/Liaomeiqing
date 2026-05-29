@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>电商平台网页设计 - 张小美设计作品集</title>
+  <meta name="description" content="电商平台网页设计项目详情，包括首页、详情页、购物车等页面设计">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">Designer</a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">首页</a></li>
+        <li><a href="works.html" class="nav-link">个人作品</a></li>
+        <li><a href="resume.html" class="nav-link">个人履历</a></li>
+        <li><a href="contact.html" class="nav-link">联系方式</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+  
+  <!-- 返回按钮 -->
+  <section class="section" style="padding-top: 6rem; padding-bottom: 1rem;">
+    <div class="container">
+      <button onclick="goBack()" class="btn btn-secondary">← 返回上一页</button>
+    </div>
+  </section>
+  
+  <!-- 作品详情区域 -->
+  <section class="section work-detail-section">
+    <div class="work-detail-container">
+      <!-- 左侧：作品图片展示区 -->
+      <div class="work-detail-left">
+        <div class="work-images">
+          <img src="image/work-3.jpg" alt="作品展示图1" class="work-detail-image">
+          <img src="image/work-3.jpg" alt="作品展示图2" class="work-detail-image">
+          <img src="image/work-3.jpg" alt="作品展示图3" class="work-detail-image">
+          <img src="image/work-3.jpg" alt="作品展示图4" class="work-detail-image">
+        </div>
+      </div>
+      
+      <!-- 右侧：作品信息固定区 -->
+      <div class="work-detail-right">
+        <div class="work-info-card">
+          <h1 class="work-detail-title">电商平台网页设计</h1>
+          
+          <div class="work-detail-tags">
+            <span class="work-tag">网页设计</span>
+            <span class="work-tag">电商</span>
+            <span class="work-tag">UX</span>
+          </div>
+          
+          <div class="work-detail-section">
+            <h3 class="work-detail-subtitle">作品背景</h3>
+            <p class="work-detail-text">
+              客户是一家高端家居品牌，计划拓展线上销售渠道。需要打造一个兼具品牌调性和销售转化的电商平台，既要展示品牌的高端定位，又要优化用户购物体验。
+            </p>
+          </div>
+          
+          <div class="work-detail-section">
+            <h3 class="work-detail-subtitle">作品介绍</h3>
+            <p class="work-detail-text">
+              本项目完成于2024年6月，历时8周完成。项目包含电商网站整体设计，涵盖首页、分类页、产品详情页、购物车、结算页等全流程页面设计。
+            </p>
+          </div>
+          
+          <div class="work-detail-section">
+            <h3 class="work-detail-subtitle">设计思路</h3>
+            <p class="work-detail-text">
+              设计采用高端简约风格，以留白和精致排版营造品质感。配色方案以中性色为主，突出产品图片展示。注重页面加载速度和交互流畅性，优化用户购物路径，提升转化率。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- 底部栏 -->
+  <footer class="footer">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 3rem; padding: 3rem 0; border-bottom: 1px solid var(--glass-border);">
+        <div>
+          <h3 style="font-size: 1.25rem; font-weight: 600; color: var(--neutral-darker); margin-bottom: 1rem;">小美设计</h3>
+          <p style="color: var(--neutral-dark); font-size: 0.9375rem; line-height: 1.6;">
+            专注于品牌设计、平面设计、UI 设计，为客户提供创意且实用的设计方案。
+          </p>
+        </div>
+        
+        <div>
+          <h3 style="font-size: 1.25rem; font-weight: 600; color: var(--neutral-darker); margin-bottom: 1rem;">快速链接</h3>
+          <ul style="list-style: none;">
+            <li style="margin-bottom: 0.75rem;"><a href="index.html" class="footer-link">首页</a></li>
+            <li style="margin-bottom: 0.75rem;"><a href="works.html" class="footer-link">个人作品</a></li>
+            <li style="margin-bottom: 0.75rem;"><a href="resume.html" class="footer-link">个人履历</a></li>
+            <li><a href="contact.html" class="footer-link">联系方式</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h3 style="font-size: 1.25rem; font-weight: 600; color: var(--neutral-darker); margin-bottom: 1rem;">联系方式</h3>
+          <ul style="list-style: none;">
+            <li style="margin-bottom: 0.75rem; color: var(--neutral-dark); font-size: 0.9375rem;">📱 +86 138 0000 0000</li>
+            <li style="margin-bottom: 0.75rem; color: var(--neutral-dark); font-size: 0.9375rem;">✉️ zhangxiaomei@design.com</li>
+            <li style="margin-bottom: 0.75rem; color: var(--neutral-dark); font-size: 0.9375rem;">💬 zhangxiaomei_design</li>
+            <li style="color: var(--neutral-dark); font-size: 0.9375rem;">📍 杭州市西湖区</li>
+          </ul>
+        </div>
+        
+        <div>
+          <h3 style="font-size: 1.25rem; font-weight: 600; color: var(--neutral-darker); margin-bottom: 1rem;">关注我</h3>
+          <div style="display: flex; gap: 1rem;">
+            <a href="#" style="width: 40px; height: 40px; background: var(--secondary-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.25rem; transition: all var(--transition-fast);" title="微信">💬</a>
+            <a href="#" style="width: 40px; height: 40px; background: var(--secondary-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.25rem; transition: all var(--transition-fast);" title="微博">📱</a>
+            <a href="#" style="width: 40px; height: 40px; background: var(--secondary-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.25rem; transition: all var(--transition-fast);" title="站酷">🎨</a>
+            <a href="#" style="width: 40px; height: 40px; background: var(--secondary-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.25rem; transition: all var(--transition-fast);" title="Behance">✨</a>
+          </div>
+          <p style="color: var(--neutral-dark); font-size: 0.875rem; margin-top: 1rem;">
+            扫码添加微信，获取更多设计灵感
+          </p>
+          <img src="image/qrcode.jpg" alt="微信二维码" style="width: 80px; height: 80px; border-radius: 12px; margin-top: 0.5rem;">
+        </div>
+      </div>
+      
+      <div style="display: flex; justify-content: space-between; align-items: center; padding: 1.5rem 0; flex-wrap: wrap; gap: 1rem;">
+        <p class="footer-text">© 2026 张小美设计工作室。All Rights Reserved.</p>
+        <div style="display: flex; gap: 2rem;">
+          <a href="#" style="color: var(--neutral-dark); font-size: 0.875rem; text-decoration: none; transition: color var(--transition-fast);">隐私政策</a>
+          <a href="#" style="color: var(--neutral-dark); font-size: 0.875rem; text-decoration: none; transition: color var(--transition-fast);">服务条款</a>
+          <a href="#" style="color: var(--neutral-dark); font-size: 0.875rem; text-decoration: none; transition: color var(--transition-fast);">网站地图</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+  <script src="js/main.js"></script>
+</body>
+</html>
